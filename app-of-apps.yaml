@@ -9,7 +9,7 @@ spec:
   source:
     path: apps
     repoURL: 'https://github.com/mintu-del/argo-cd-app-of-apps-demo'
-    targetRevision: HEAD
+    targetRevision: TAIL
   project: default
   # syncPolicy:
   #   automated:
